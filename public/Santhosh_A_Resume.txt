@@ -1,0 +1,44 @@
+                                       SANTHOSH A
+                                      Python Full Stack Developer
+                                 Gudalur, Nilgiris, Tamil Nadu | +91 6380913452
+                              santhoshanbarasan6@gmail.com | LinkedIn | GitHub
+
+PROFESSIONAL SUMMARY
+Computer Science and Engineering graduate with training in Python full stack development and hands-on
+experience building web applications using React and Django REST Framework. Familiar with REST API
+integration, authentication and relational databases. Seeking an entry-level software development role to
+apply technical skills and grow through practical experience.
+EDUCATION
+Bachelor of Engineering: Computer Science and Engineering                                      2022 – 2026
+Nehru Institute of Technology                                                            COIMBATORE, INDIA
+TECHNICAL SKILLS
+Programming: Python, JavaScript, SQL
+Frontend: HTML, CSS, React JS, Bootstrap
+Backend: Django, Django REST Framework, REST APIs, JWT authentication
+Databases: MySQL, SQLite, MongoDB (basic knowledge)
+Developer tools: Git, GitHub, VS Code
+PRACTICAL EXPERIENCE
+Python Full Stack Development Trainee | Qaroo India Private Limited
+• Developed responsive web interfaces using HTML, CSS, JavaScript and React JS.
+• Practised backend development with Python, Django, REST APIs and database integration.
+PROJECTS
+FixNear | Local Technician Booking & Service Tracking
+React JS, Django, Django REST Framework, SQLite, JWT
+• Developed a full-stack platform connecting customers with local technicians for service bookings and
+  tracking.
+• Implemented role-based access for customers, technicians and administrators, with JWT authentication
+  and protected routes.
+• Built booking workflows, technician verification, status updates, notifications, reviews and complaints
+  using REST APIs.
+Source code: github.com/smoke0143/FixNear
+Carbon Credit Fraud Detection System
+Python, Machine Learning, Isolation Forest
+• Built an anomaly detection model using Isolation Forest to identify potentially fraudulent carbon credit
+  projects.
+• Classified projects into Low, Medium and High-risk categories to support fraud-risk assessment.
+CERTIFICATIONS
+• Python for Data Science & AI – (Coursera)
+• Introduction to Artificial Intelligence – (Coursera)
+• Generative AI: Introduction and Applications – (Coursera)
+LANGUAGES
+English | Tamil | Malayalam
