@@ -44,7 +44,7 @@ export function AboutSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.45 }}
-          className="flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white/95 p-7 shadow-xs dark:border-white/[0.08] dark:bg-[#0D101D]/95 dark:shadow-none sm:p-9 lg:col-span-7 lg:p-10"
+          className="flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white/95 p-7 shadow-xs transition-colors duration-150 hover:border-violet-400/60 dark:border-white/[0.08] dark:bg-[#0D101D]/95 dark:shadow-none dark:hover:border-violet-500/40 sm:p-9 lg:col-span-7 lg:p-10"
         >
           <div className="space-y-6 text-[15px] leading-[1.75] text-slate-600 dark:text-slate-300 sm:text-base">
             {ABOUT_PARAGRAPHS.map((paragraph, index) => (
@@ -92,9 +92,8 @@ export function AboutSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.35, delay: idx * 0.04 }}
-                className={`flex flex-col rounded-2xl border border-slate-200/90 bg-white/95 p-5 shadow-xs transition-colors duration-150 hover:border-violet-400/60 dark:border-white/[0.08] dark:bg-[#0D101D]/95 dark:shadow-none dark:hover:border-violet-500/40 sm:p-6 ${
-                  item.fullWidth ? 'sm:col-span-2' : ''
-                }`}
+                className={`flex flex-col rounded-2xl border border-slate-200/90 bg-white/95 p-5 shadow-xs transition-colors duration-150 hover:border-violet-400/60 dark:border-white/[0.08] dark:bg-[#0D101D]/95 dark:shadow-none dark:hover:border-violet-500/40 sm:p-6 ${item.fullWidth ? 'sm:col-span-2' : ''
+                  }`}
               >
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-violet-200/80 bg-violet-50 text-violet-600 dark:border-violet-500/20 dark:bg-violet-500/15 dark:text-violet-400">
                   <Icon className="h-[18px] w-[18px]" aria-hidden="true" />

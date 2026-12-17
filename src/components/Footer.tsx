@@ -1,3 +1,4 @@
+
 import { ArrowUp, GitBranch, Linkedin, Mail } from 'lucide-react';
 import {
   NAV_ITEMS,
@@ -56,7 +57,7 @@ export function Footer({ links, onNavigate }: FooterProps) {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn profile"
-              className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-600 transition-colors hover:border-blue-400/60 hover:bg-white hover:text-slate-950 dark:border-white/10 dark:bg-[#0D1322] dark:text-slate-300 dark:hover:border-blue-500/40 dark:hover:text-white"
+              className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-600 transition-colors hover:border-blue-400/60 hover:bg-white hover:text-slate-950 dark:border-white/10 dark:bg-[#0D1322] dark:text-slate-300 dark:hover:border-blue-500/40 dark:hover:bg-[#1B2540] dark:hover:text-white"
             >
               <Linkedin className="h-4 w-4" aria-hidden="true" />
             </a>
@@ -67,7 +68,7 @@ export function Footer({ links, onNavigate }: FooterProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub profile"
-                className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-600 transition-colors hover:border-blue-400/60 hover:bg-white hover:text-slate-950 dark:border-white/10 dark:bg-[#0D1322] dark:text-slate-300 dark:hover:border-blue-500/40 dark:hover:text-white"
+                className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-600 transition-colors hover:border-blue-400/60 hover:bg-white hover:text-slate-950 dark:border-white/10 dark:bg-[#0D1322] dark:text-slate-300 dark:hover:border-blue-500/40 dark:hover:bg-[#1B2540] dark:hover:text-white"
               >
                 <GitBranch className="h-4 w-4" aria-hidden="true" />
               </a>
@@ -76,7 +77,7 @@ export function Footer({ links, onNavigate }: FooterProps) {
             <a
               href={`mailto:${PERSONAL_INFO.email}`}
               aria-label="Send email to Santhosh A"
-              className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-600 transition-colors hover:border-blue-400/60 hover:bg-white hover:text-slate-950 dark:border-white/10 dark:bg-[#0D1322] dark:text-slate-300 dark:hover:border-blue-500/40 dark:hover:text-white"
+              className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-600 transition-colors hover:border-blue-400/60 hover:bg-white hover:text-slate-950 dark:border-white/10 dark:bg-[#0D1322] dark:text-slate-300 dark:hover:border-blue-500/40 dark:hover:bg-[#1B2540] dark:hover:text-white"
             >
               <Mail className="h-4 w-4" aria-hidden="true" />
             </a>
@@ -85,7 +86,7 @@ export function Footer({ links, onNavigate }: FooterProps) {
               type="button"
               onClick={scrollToTop}
               aria-label="Back to top"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-medium text-slate-700 transition-colors hover:border-blue-400/60 hover:bg-white hover:text-slate-950 dark:border-white/10 dark:bg-[#0D1322] dark:text-slate-200 dark:hover:border-blue-500/40 dark:hover:text-white cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-medium text-slate-700 transition-colors hover:border-blue-400/60 hover:bg-white hover:text-slate-950 dark:border-white/10 dark:bg-[#0D1322] dark:text-slate-200 dark:hover:border-blue-500/40 dark:hover:bg-[#1B2540] dark:hover:text-white cursor-pointer whitespace-nowrap"
             >
               <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />
               Top
