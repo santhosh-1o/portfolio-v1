@@ -251,7 +251,7 @@ test('SKILLS_LIST and HERO_TECH_STACK_NAMES strictly match the 16 approved skill
 });
 
 test('project data matches simple authentic project specs', () => {
-  assert.equal(FIXNEAR_DATA.defaultRepoUrl, 'https://github.com/smoke0143/FixNear');
+  assert.equal(FIXNEAR_DATA.defaultRepoUrl, 'https://github.com/santhosh-1o/FixNear');
   assert.equal(FIXNEAR_DATA.cardHighlights.length, 4);
   assert.deepEqual(FIXNEAR_DATA.architectureSteps, [
     'React Frontend',

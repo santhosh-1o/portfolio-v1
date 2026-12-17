@@ -15,7 +15,7 @@ interface ContactSectionProps {
   profileZoom?: ProfileImageZoom;
 }
 
-const GITHUB_PROFILE_URL = 'https://github.com/smoke0143';
+const GITHUB_PROFILE_URL = 'https://github.com/santhosh-1o';
 
 const INITIAL_FIELDS: ContactFormFields = {
   name: '',

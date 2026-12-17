@@ -30,7 +30,7 @@ React JS, Django, Django REST Framework, SQLite, JWT
   and protected routes.
 • Built booking workflows, technician verification, status updates, notifications, reviews and complaints
   using REST APIs.
-Source code: github.com/smoke0143/FixNear
+Source code: github.com/santhosh-1o/FixNear
 Carbon Credit Fraud Detection System
 Python, Machine Learning, Isolation Forest
 • Built an anomaly detection model using Isolation Forest to identify potentially fraudulent carbon credit

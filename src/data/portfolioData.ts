@@ -32,10 +32,10 @@ export interface EditableLinksConfig {
 }
 
 export const DEFAULT_EDITABLE_LINKS: EditableLinksConfig = {
-  githubProfile: 'https://github.com/smoke0143',
+  githubProfile: 'https://github.com/santhosh-1o',
   leetcodeProfile: '',
   hackerrankProfile: '',
-  fixnearRepo: 'https://github.com/smoke0143/FixNear',
+  fixnearRepo: 'https://github.com/santhosh-1o/FixNear',
   fixnearDemo: '',
   carbonRepo: '',
   expenseRepo: '',
@@ -228,7 +228,7 @@ export const FIXNEAR_DATA = {
   shortTitle: 'FixNear',
   category: 'Full-Stack Web Application',
   status: 'In Development',
-  defaultRepoUrl: 'https://github.com/smoke0143/FixNear',
+  defaultRepoUrl: 'https://github.com/santhosh-1o/FixNear',
   description:
     'FixNear is a full-stack web application that helps customers find and book local technicians for different services. Customers can create bookings, technicians can accept requests and update service progress, and administrators can manage users and technician verification.',
   cardHighlights: [

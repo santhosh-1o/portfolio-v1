@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { ArrowRight, ExternalLink, GitBranch, X } from 'lucide-react';
+import { ArrowRight, ExternalLink, Github, X } from 'lucide-react';
 import {
   FIXNEAR_DATA,
   SECONDARY_PROJECTS,
@@ -226,7 +226,7 @@ export function ProjectDetailModal({
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-indigo-700 dark:bg-blue-600 dark:hover:bg-blue-500"
                 >
-                  <GitBranch className="h-3.5 w-3.5" aria-hidden="true" />
+                  <Github className="h-3.5 w-3.5" aria-hidden="true" />
                   GitHub Repository
                 </a>
 
@@ -408,7 +408,7 @@ export function ProjectDetailModal({
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-indigo-700 dark:bg-blue-600 dark:hover:bg-blue-500"
                 >
-                  <GitBranch className="h-3.5 w-3.5" aria-hidden="true" />
+                  <Github className="h-3.5 w-3.5" aria-hidden="true" />
                   GitHub Repository
                 </a>
               )}

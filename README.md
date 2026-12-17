@@ -28,14 +28,14 @@ This ZIP contains the **full project** based on the original V1 AI Studio export
 - Original uploaded photograph is bundled at `public/assets/santhosh-profile.webp`. There is no Change Photo control or visitor-uploaded/localStorage photo.
 - Both **Download Resume** buttons now open a résumé preview popup matching the requested layout. It displays the original PDF page, offers **Download .TXT**, and opens the **original PDF** for printing or saving via the browser viewer. No HTML résumé is generated; the original PDF stays unchanged.
 - Direct Contact card has independent natural height, compact left-aligned social links, and Compose Email is beneath the helper text and left-aligned. The contact form opens the visitor's email application; it does not send email automatically.
-- GitHub defaults to https://github.com/smoke0143, and FixNear repository to https://github.com/smoke0143/FixNear.
+- GitHub defaults to https://github.com/santhosh-1o, and FixNear repository to https://github.com/santhosh-1o/FixNear.
 - Updated `esbuild` to `^0.28.2` to resolve Vite 8 dependency conflict. Removed AI Studio temporary logs, obsolete photo/HTML résumé tools and Bun lockfile.
 - Existing V1 colors, light/dark theme, animated particle background, other sections and navigation are preserved.
 
 ## Publish on GitHub and Vercel
 
 1. Verify `npm run build` locally.
-2. Create an **empty public** GitHub repository `smoke0143/portfolio-v1`.
+2. Create an **empty public** GitHub repository `santhosh-1o/portfolio-v1`.
 3. In the extracted project directory run:
 
    ```powershell
@@ -43,7 +43,7 @@ This ZIP contains the **full project** based on the original V1 AI Studio export
    git add .
    git commit -m "Initial commit: Portfolio V1"
    git branch -M main
-   git remote add origin https://github.com/smoke0143/portfolio-v1.git
+   git remote add origin https://github.com/santhosh-1o/portfolio-v1.git
    git push -u origin main
    ```
 

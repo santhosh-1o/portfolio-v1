@@ -1,4 +1,4 @@
-import { ArrowRight, ExternalLink, GitBranch } from 'lucide-react';
+import { ArrowRight, ExternalLink, Github } from 'lucide-react';
 import {
   FIXNEAR_DATA,
   type EditableLinksConfig,
@@ -108,7 +108,7 @@ export function ProjectsSection({
             data-testid="fixnear-github-btn"
             className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-4 py-2 text-xs font-medium text-slate-800 transition-colors duration-200 hover:border-indigo-400 hover:bg-indigo-50 hover:text-indigo-900 active:border-indigo-500 active:bg-indigo-100 active:text-indigo-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:border-white/15 dark:bg-[#0F1526]/60 dark:text-white dark:hover:border-indigo-400/60 dark:hover:bg-indigo-500/20 dark:hover:text-white dark:active:border-indigo-400/80 dark:active:bg-indigo-500/30 dark:active:text-white dark:focus-visible:ring-indigo-400 dark:focus-visible:ring-offset-[#0C101B]"
           >
-            <GitBranch className="h-3.5 w-3.5 text-current" aria-hidden="true" />
+            <Github className="h-3.5 w-3.5 text-current" aria-hidden="true" />
             GitHub Repository
           </a>
 

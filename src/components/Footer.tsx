@@ -1,5 +1,5 @@
 
-import { ArrowUp, GitBranch, Linkedin, Mail } from 'lucide-react';
+import { ArrowUp, Github, Linkedin, Mail } from 'lucide-react';
 import {
   NAV_ITEMS,
   PERSONAL_INFO,
@@ -13,7 +13,7 @@ interface FooterProps {
 }
 
 export function Footer({ links, onNavigate }: FooterProps) {
-  const githubUrl = sanitizeExternalUrl(links.githubProfile) || 'https://github.com/smoke0143';
+  const githubUrl = sanitizeExternalUrl(links.githubProfile) || 'https://github.com/santhosh-1o';
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -70,7 +70,7 @@ export function Footer({ links, onNavigate }: FooterProps) {
                 aria-label="GitHub profile"
                 className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-600 transition-colors hover:border-blue-400/60 hover:bg-white hover:text-slate-950 dark:border-white/10 dark:bg-[#0D1322] dark:text-slate-300 dark:hover:border-blue-500/40 dark:hover:bg-[#1B2540] dark:hover:text-white"
               >
-                <GitBranch className="h-4 w-4" aria-hidden="true" />
+                <Github className="h-4 w-4" aria-hidden="true" />
               </a>
             )}
 

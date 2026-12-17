@@ -1,4 +1,4 @@
-import { ArrowRight, GitBranch } from 'lucide-react';
+import { ArrowRight, Github } from 'lucide-react';
 import {
   SECONDARY_PROJECTS,
   type EditableLinksConfig,
@@ -86,7 +86,7 @@ export function SecondaryProjectCards({
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2 text-xs font-medium text-slate-700 transition-colors hover:border-indigo-300 hover:bg-white hover:text-slate-950 dark:border-white/12 dark:bg-[#121827] dark:text-slate-200 dark:hover:border-violet-400/40 dark:hover:text-white"
                   >
-                    <GitBranch className="h-3.5 w-3.5" aria-hidden="true" />
+                    <Github className="h-3.5 w-3.5" aria-hidden="true" />
                     GitHub Repository
                   </a>
                 )}
